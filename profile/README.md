@@ -13,6 +13,10 @@ FlowSpec on your routers, blackholing upstream, or rerouting to a scrubbing cent
 This organization holds the open integrations around flowwler. flowwler itself is
 commercial software and is not published here.
 
+## Integrations
+
+- [CheckMK plugin](https://github.com/flowwler/checkmk-flowwler): daemon health, flow exporters, BGP peers and active mitigations in CheckMK
+
 ## Documentation
 
 - [How it works](https://flowwler.net/how-it-works/)
