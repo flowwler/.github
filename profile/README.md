@@ -13,4 +13,15 @@ FlowSpec on your routers, blackholing upstream, or rerouting to a scrubbing cent
 This organization holds the open integrations around flowwler. flowwler itself is
 commercial software and is not published here.
 
-[Website](https://flowwler.net) · Made by [level66.network](https://level66.network)
+## Documentation
+
+- [How it works](https://flowwler.net/how-it-works/)
+- [Getting started](https://flowwler.net/getting-started/)
+- [Installation](https://flowwler.net/installation/)
+- [Configuration](https://flowwler.net/configuration/)
+- [Router configuration](https://flowwler.net/router-configuration/)
+- [Script and webhook adapters](https://flowwler.net/mitigation-adapters/)
+- [REST API](https://flowwler.net/rest-api/)
+- [Changelog](https://flowwler.net/changelog/)
+
+[Website](https://flowwler.net) · [Pricing](https://flowwler.net/pricing/) · [Comparison](https://flowwler.net/comparison/) · Made by [level66.network](https://level66.network)
