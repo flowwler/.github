@@ -1,7 +1,9 @@
-<a href="https://flowwler.net"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flowwler/.github/main/profile/logos/flowwler_logo_light.svg">
-  <img src="https://raw.githubusercontent.com/flowwler/.github/main/profile/logos/flowwler_logo_dark.svg" alt="flowwler" height="64">
-</picture></a>
+<p>
+  <a href="https://flowwler.net"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flowwler/.github/main/profile/logos/flowwler_logo_light.svg">
+    <img src="https://raw.githubusercontent.com/flowwler/.github/main/profile/logos/flowwler_logo_dark.svg" alt="flowwler" height="64">
+  </picture></a>
+</p>
 
 **The controller for DDoS mitigation.**
 
